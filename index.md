@@ -19,6 +19,7 @@ I am currently an Associate Professor at Xiamen University. My research interest
 - **Hong Liu**, Yongqing Sun, Shin’ichi Satoh. Rethinking Robust 3D Recognition via Multi-view Test-Time Adaptation. 画像の認識・理解シンポジウム (MIRU), 2023.
 - **Hong Liu**, Rongrong Ji, Jie Li, Baochang Zhang, Yue Gao, Yongjian Wu, Feiyue Huang. [Universal Adversarial Perturbation via Prior Driven Uncertainty Approximation](http://mac.xmu.edu.cn/rrji/papers/Universal%20Adversarial%20Perturbation%20via%20Prior%20D.pdf). ICCV, 2019. (Oral). [[CODES](https://github.com/LynnHongLiu/PDUA)]
 - **Hong Liu** and Yitong Lu. [DoubleCCA: Improving Foundation Model Group Robustness with Random Sentence Embeddings](https://arxiv.org/abs/2411.16236). In Arxiv, 2024.
+- Yugen Qiu, Ziqiang Zhang, **Hong Liu#**. Stable Readouts Are Not Control Knobs: Detection-to-Control Sanity Checks for Hallucination Probes. AAAI 2027. (# Corresponding Author)
 - Junjie Zeng, Jie Li, Qian Chen, **Hong Liu#**, Rongrong Ji.An Imperceptible Character-Level Perturbation Method Against RAG Privacy Risks. Journal of Chinese Information Processing, 2026. (In Chinese, # Corresponding Author)
 - Yaoyu Jin, Xiaochun Yang#, **Hong Liu#**, Leixia Wang, Jian Li, Rui Ding, Bin Wang. COPYLENS: Towards Copyrighted Characters Infringement Detection via Copyright-Aware Prompt Learning. CVPR 2026. (# Corresponding Author)
 - Sisuo Lyu, **Hong Liu#**, Jie Li, Yan Teng, Yingchun Wang. Improving Foundation Model Group Robustness with Auxiliary Sentence Embeddings. TMRL 2026. (# Corresponding Author)[[CODES](https://github.com/sisuolv/doublecca)]
@@ -54,8 +55,9 @@ I am currently an Associate Professor at Xiamen University. My research interest
 - Huafeng Kuang, Rongrong Ji, **Hong Liu**, Shengchuan Zhang, Xiaoshuai Sun, Feiyue Huang, Baochang Zhang. Multi-modal Multi-layer Fusion Network with Average Binary Center Loss for Face Anti-spoofing. ACM MM, 2019. [[CODES](https://github.com/LynnHongLiu/Face-anti-spoofing)]
 
 
-### Fast Nearest Neighbour Search
+### Efficient AI 
 
+- Ziqiang Zhang, Yugen Qiu, **Hong Liu**, Liujuan Cao. HyperKV: Structure-Aware KV-Cache Compression via Dynamic Hypergraphs for Long-Context LLMs. AAAI, 2027.
 - **Hong Liu**. [Sparse-Inductive Generative Adversarial Hashing for Nearest Neighbor Search](https://arxiv.org/abs/2306.06928). In Arxiv 2023.
 - **Hong Liu**, Rongrong Ji, Jingdong Wang, Chunhua Shen. [Ordinal Constraint Binary Coding for Approximate Nearest Neighbor Search](http://ieeexplore.ieee.org/document/8326558/). IEEE Trans. on Pattern Analysis and Machine Intelligence. Volume: 41, Issue: 4, 2019. 
 - **Hong Liu**, Mingbao Lin, Shengchuan Zhang, Yongjian Wu, Feiyue Huang, Rongrong Ji. [Dense Auto-Encoder Hashing for Robust Cross-Modality Retrieval](https://dl.acm.org/citation.cfm?id=3240684). ACM MM, 2018.  [[CODES](https://github.com/LynnHongLiu/DAH)]
@@ -72,6 +74,7 @@ I am currently an Associate Professor at Xiamen University. My research interest
 - Jianqiang Qian, Xianmin Lin, **Hong Liu**, Youming Deng,  Rongrong Ji. [Towards Compact Visual Descriptor via Deep Fisher Network with Binary Embedding](https://lynnhongliu.github.io/hliu/icme18.pdf). ICME, 2018. (Oral) 
 
 ### Other Topics
+- Jiarun Gan, HanleiLi, **Hong Liu**, Hui Li, Xianming Lin, Miaohui Zhang. Boosting Multimodal Retrieval-Augmented Generation for Knowledge-Based VQA with One-pass Ladder Reranking. AAAI 2027.
 - Jun-Xiu Li, Xiao Wu, **Hong Liu**, Yu-Pei Song, Qi He. Rethinking Low-Frequency Bias in Transformers for Crowd Localization. ACM MM 2026.
 - Yangze Liu, **Hong Liu#**. Rethinking Dataset Quantization: Efficient Coreset Selection via Semantically-Aware Data Augmentation. TMLR 2026. (# Corresponding Author)
 - Hongyi Lan, Jiaqi Song, Zhengjia Zhong, Hui Li, **Hong Liu**, Xianming Liu, Rongrong Ji. EMA: An Episodic Memory Agent for Efficient and Selective Memory. ACL Findings 2026.
